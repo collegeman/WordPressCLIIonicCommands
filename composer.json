@@ -1,0 +1,29 @@
+{
+    "name": "collegeman/wp-cli-ionic",
+    "description": "WP-CLI commands for scaffolding Ionic-WordPress plugins",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Aaron Collegeman",
+            "email": "aaroncollegeman@gmail.com"
+        }
+    ],
+    "homepage": "https://github.com/collegeman/WordPressCLIIonicCommands",
+    "support": {
+        "issues": "https://github.com/collegeman/WordPressCLIIonicCommands/issues",
+        "source": "https://github.com/collegeman/WordPressCLIIonicCommands"
+    },
+    "require": {
+        "php": ">=8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Collegeman\\WPCLIIonic\\": "src/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}
